@@ -1,0 +1,6 @@
+# normalize.css NOTICE（上站用草稿）
+本仓为 necolas/normalize.css 的收编存档（叠象，diexiang）。
+- 上游：https://github.com/necolas/normalize.css
+- 许可：MIT（Copyright © Nicolas Gallagher and Jonathan Neal），原样保留于 LICENSE.md
+- 原版 README 存档于 docs/README-upstream.md
+- 本仓仅做存档与社区延续，代码底层不做重写
